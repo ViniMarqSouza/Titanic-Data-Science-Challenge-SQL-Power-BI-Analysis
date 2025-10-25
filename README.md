@@ -92,10 +92,10 @@ Imagens e scripts exemplares estão disponíveis nas pastas correspondentes.
 
 ## Autor
 
-**Leandro Soares**  
-Instrutor de tecnologia – SENAI  
-Especialista em Engenharia de Dados e Ciência de Dados  
-Contato: [Seu LinkedIn] | [Seu Email]
+**Vinícius Marques**  
+Analista de Dados 
+
+Contato: [LinkedIn](https://www.linkedin.com/in/vinicius-marques-souza/)
 
 ***
 
